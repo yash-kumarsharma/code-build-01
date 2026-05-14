@@ -1,0 +1,15 @@
+version: 0.2
+
+phases:
+  install:
+    commands:
+      - npm install express
+      - npm install figlet
+    
+  build:
+    commands:
+
+
+artifacts:
+  files:
+    - 'code-build-01/index.js'
